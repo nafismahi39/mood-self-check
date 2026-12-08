@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mood Self-Check · Social media and wellbeing screening</title>
+<meta name="description" content="A free, anonymous research screening for depression-related distress among university students, with explainable AI, a 7-day wellbeing plan and Bangladesh support contacts. Not a diagnosis.">
+<meta name="theme-color" content="#0f766e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🌱%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+<a class="sr" href="#main">Skip to content</a>
+<header class="top">
+  <div class="top-in">
+    <a class="logo" href="#home" aria-label="Mood Self-Check home"><span class="logo-mark">🌱</span>Mood Self-Check</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#home" data-v="home">Home</a>
+      <a href="#check" data-v="check">Check-in</a>
+      <a href="#result" data-v="result" class="dis" data-need="any">My result</a>
+      <a href="#why" data-v="why" class="dis" data-need="ml">Why? (XAI)</a>
+      <a href="#plan" data-v="plan" class="dis" data-need="any">My plan</a>
+      <a href="#journey" data-v="journey">Journey</a>
+      <a href="#help" data-v="help">Get help</a>
+      <a href="#about" data-v="about">About</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <section class="view" id="v-home" aria-labelledby="h-home"></section>
+  <section class="view" id="v-check" aria-label="Thesis questionnaire"></section>
+  <section class="view" id="v-phq" aria-label="PHQ-9 questionnaire"></section>
+  <section class="view" id="v-result" aria-live="polite" aria-label="Your result"></section>
+  <section class="view" id="v-why" aria-label="Explainable AI"></section>
+  <section class="view" id="v-plan" aria-label="Your 7-day plan"></section>
+  <section class="view" id="v-journey" aria-label="Your journey"></section>
+  <section class="view" id="v-help" aria-label="Get help"></section>
+  <section class="view" id="v-about" aria-label="About the study"></section>
+</main>
+<footer class="foot">Mood Self-Check is a research screening tool, not a diagnosis. If you are in danger, call 999. · Based on an undergraduate thesis, Department of CSE, Daffodil International University.</footer>
+
+<button class="fab" id="fab" aria-expanded="false" aria-controls="chat">💬 <span>Ask Itnan</span></button>
+<div class="chat" id="chat" role="dialog" aria-label="Chat with Itnan">
+  <div class="chat-h"><span style="font-size:1.6rem">🌱</span><div><b>Itnan</b><small>Answers about the app, your result and support</small></div><button id="chat-x" aria-label="Close chat">✕</button></div>
+  <div class="chat-b" id="chat-b"></div>
+  <div class="chips" id="chips"></div>
+  <form class="chat-f" id="chat-f"><input id="chat-i" autocomplete="off" placeholder="Type a question…" aria-label="Your message" maxlength="600"><button class="btn primary sm" type="submit">Send</button></form>
+</div>
+<script src="config.js?v=3"></script>
+<script src="engine.js?v=3"></script>
+<script src="app.js?v=3"></script>
+</body>
+</html>
